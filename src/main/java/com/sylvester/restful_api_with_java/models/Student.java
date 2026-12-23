@@ -1,4 +1,4 @@
-package com.sylvester.restful_api_with_java.controllers;
+package com.sylvester.restful_api_with_java.models;
 
 
 import jakarta.persistence.*;
@@ -11,7 +11,7 @@ public class Student {
 
 
     @Id
-    @GeneratedValue(strategy = SEQUENCE)
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Integer Id;
 
     @Column
@@ -24,7 +24,7 @@ public class Student {
         return Id;
     }
 
-    public void setId(int id) {
+    public void setId(Integer id) {
         Id = id;
     }
 

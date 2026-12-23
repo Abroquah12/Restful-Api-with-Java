@@ -1,4 +1,8 @@
 package com.sylvester.restful_api_with_java.repository;
 
-public interface studentRepository {
+import org.springframework.data.jpa.repository.JpaRepository;
+import  com.sylvester.restful_api_with_java.models.Student;
+
+public interface StudentRepository extends JpaRepository<Student, Integer>{
+
 }
